@@ -1,0 +1,41 @@
+# Auto detect text files and normalise to LF
+* text=auto eol=lf
+
+# Explicit text files
+*.cs        text diff=csharp
+*.csproj    text
+*.sln       text
+*.props     text
+*.targets   text
+*.config    text
+
+*.ts        text
+*.tsx       text
+*.js        text
+*.jsx       text
+*.json      text
+*.html      text
+*.css       text
+*.scss      text
+*.md        text
+*.yml       text
+*.yaml      text
+
+*.sh        text eol=lf
+*.bash      text eol=lf
+Dockerfile  text eol=lf
+*.sql       text eol=lf
+
+# Binary files
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.webp      binary
+*.woff      binary
+*.woff2     binary
+*.ttf       binary
+*.eot       binary
+*.pdf       binary
+*.zip       binary

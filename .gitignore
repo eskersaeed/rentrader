@@ -1,0 +1,78 @@
+# ========================================
+# .NET / C#
+# ========================================
+api/**/bin/
+api/**/obj/
+api/**/.vs/
+api/**/*.user
+api/**/*.suo
+api/**/*.cache
+api/**/project.lock.json
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+**/packages/
+*.nupkg
+
+# ========================================
+# Node / React
+# ========================================
+web/node_modules/
+web/dist/
+web/.cache/
+web/coverage/
+web/*.tsbuildinfo
+
+# ========================================
+# Environment & Secrets
+# ========================================
+.env
+.env.local
+.env.*.local
+*.env
+appsettings.Development.json
+appsettings.Local.json
+
+# ========================================
+# Docker
+# ========================================
+docker/data/
+
+# ========================================
+# OS Files
+# ========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================================
+# IDE / Editor
+# ========================================
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+
+# VS Code - keep shared settings, ignore personal
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ========================================
+# Logs & Temp
+# ========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+tmp/
+temp/
