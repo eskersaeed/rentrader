@@ -1,3 +1,5 @@
+using Rentrader.Domain.Enums;
+
 namespace Rentrader.Domain.Entities;
 
 public class User
@@ -12,4 +14,3 @@ public class User
     public DateTime? UpdatedAt { get; set; }
     public bool IsActive { get; set; } = true;
 }
-EOF

@@ -1,3 +1,5 @@
+using Rentrader.Domain.Enums;
+
 namespace Rentrader.Domain.Entities;
 
 public class Property
@@ -14,7 +16,6 @@ public class Property
     public bool IsFurnished { get; set; }
     public bool PetsAllowed { get; set; }
 
-    // Address
     public string AddressLine1 { get; set; } = string.Empty;
     public string AddressLine2 { get; set; } = string.Empty;
     public string City { get; set; } = string.Empty;
@@ -23,7 +24,6 @@ public class Property
     public double Latitude { get; set; }
     public double Longitude { get; set; }
 
-    // Relationships
     public Guid LandlordId { get; set; }
     public User Landlord { get; set; } = null!;
     public ICollection<PropertyImage> Images { get; set; } = new List<PropertyImage>();
